@@ -1,0 +1,206 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+/* ================= NAVBAR DESIGN ================= */
+
+nav {
+    background-color: #111;
+    padding: 15px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* Logo */
+
+nav .logo {
+    color: #f4b400;
+    font-size: 26px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    cursor: pointer;
+}
+
+/* Menu List */
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 25px;
+}
+
+/* Links */
+
+nav ul li a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 16px;
+    padding: 8px 12px;
+    transition: all 0.3s ease;
+}
+
+/* Hover & Active */
+
+nav ul li a:hover,
+nav ul li a.active {
+    background-color: #f4b400;
+    color: #111;
+    border-radius: 5px;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        margin-top: 10px;
+    }
+
+    nav ul li {
+        margin: 10px 0;
+    }
+}
+
+/* ================= CAROUSEL ================= */
+
+/* ================= CAROUSEL ================= */
+
+.carousel {
+    width: 90%;
+    max-width: 900px;
+    margin: 20px auto;
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.slides {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+    width: 100%;
+}
+
+.slides img {
+    width: 100%;       /* Each image takes full carousel width */
+    min-width: 100%;   /* Prevent images from shrinking */
+    height: 400px;
+    object-fit: cover;
+    border-radius: 10px; /* Optional rounded corners for each image */
+}
+
+/* Buttons */
+
+.prev, .next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0,0,0,0.6);
+    color: #fff;
+    border: none;
+    padding: 12px;
+    cursor: pointer;
+    font-size: 20px;
+    border-radius: 50%;
+    z-index: 10;
+}
+
+.prev { left: 15px; }
+.next { right: 15px; }
+
+/* Dots */
+
+.dots {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.dot {
+    height: 12px;
+    width: 12px;
+    background: #bbb;
+    display: inline-block;
+    border-radius: 50%;
+    margin: 5px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.dot.active {
+    background: #f4b400;
+}
+
+
+/* ================= INFO ================= */
+
+.info {
+    text-align: center;
+    padding: 20px;
+}
+
+.info h1 {
+    margin-bottom: 10px;
+}
+
+.info h2, 
+.info h3, 
+.info h4 {
+    margin-bottom: 8px;
+}
+
+/* ================= CONTENT ================= */
+
+.content {
+    width: 80%;
+    margin: 30px auto;
+}
+
+.content h2 {
+    margin-bottom: 10px;
+}
+
+.content p {
+    line-height: 1.6;
+}
+
+.content ul {
+    margin-left: 20px;
+}
+
+.content ul li {
+    margin: 8px 0;
+}
+
+/* ================= FOOTER ================= */
+
+.footer {
+    background: #222;
+    color: #fff;
+    padding: 30px 0;
+    text-align: center;
+    margin-top: 40px;
+}
+
+.footer h3 {
+    color: #f4b400;
+    margin-bottom: 10px;
+}
+
+.footer p {
+    font-size: 14px;
+    margin: 5px 0;
+}
